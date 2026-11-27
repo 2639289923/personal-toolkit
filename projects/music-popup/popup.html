@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>随听</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="library.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><img src="icons/32.png" alt=""><h1>随听</h1><button type="button" id="radio" aria-pressed="false">⤨ 随机听</button></header>
+    <form id="search-form" role="search">
+      <input id="query" type="search" aria-label="歌名、作者或关键词" placeholder="歌名、作者或关键词" maxlength="80" required>
+      <button id="search" type="submit">搜索</button>
+    </form>
+
+    <section class="deck" aria-label="播放器">
+      <div class="track">
+        <div class="cover" aria-hidden="true">♪</div>
+        <div class="track-text">
+          <h2 id="title">选择一首歌</h2>
+          <p id="artist">点击下方曲目开始播放</p>
+        </div>
+        <button type="button" id="save-current" aria-label="下载当前曲目" title="下载当前曲目" disabled>↓</button>
+      </div>
+      <div class="seek-row">
+        <output id="elapsed">0:00</output>
+        <input id="seek" type="range" min="0" max="1" value="0" step="1" aria-label="播放进度" disabled>
+        <output id="duration">0:00</output>
+      </div>
+      <div class="transport">
+        <div class="volume"><span aria-hidden="true">◖</span><input id="volume" type="range" min="0" max="100" value="75" aria-label="音量"></div>
+        <div class="play-buttons">
+          <button type="button" id="prev" aria-label="上一首" title="上一首" disabled>‹</button>
+          <button type="button" id="play" aria-label="播放" title="播放" disabled>▶</button>
+          <button type="button" id="next" aria-label="下一首" title="下一首" disabled>›</button>
+        </div>
+      </div>
+    </section>
+
+    <p id="status" role="status" hidden></p>
+    <div class="list-header"><h2 id="list-label">推荐曲目</h2><button type="button" id="recommend" hidden>推荐</button></div>
+    <ul id="tracks" aria-labelledby="list-label"></ul>
+  </main>
+</body>
+</html>
+

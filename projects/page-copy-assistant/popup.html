@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>网页复制助手</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/32.png" alt="">
+      <h1>网页复制助手</h1>
+    </header>
+    <div class="actions">
+      <button type="button" class="primary" id="page" disabled>复制整页</button>
+      <button type="button" id="selection" disabled>复制选中</button>
+    </div>
+    <label class="option"><input type="checkbox" id="plain"> 仅复制纯文字</label>
+    <button type="button" id="unlock" aria-pressed="false" disabled>恢复网页选中与复制</button>
+    <p class="hint">整页复制范围为当前已加载的网页内容。</p>
+    <p id="status" role="status" hidden></p>
+  </main>
+</body>
+</html>
+

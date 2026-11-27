@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Conversation Toolkit",
+  "version": "1.4.0",
+  "description": "Optimize long ChatGPT conversations and export full sessions with one click.",
+  "icons": {
+    "16": "image/icon16.png",
+    "48": "image/icon48.png",
+    "128": "image/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "core/state.js",
+        "core/i18n.js",
+        "utils/storage.js",
+        "utils/dom.js",
+        "ui/theme.js",
+        "features/folders.js",
+        "features/search.js",
+        "features/latex-copy.js",
+        "features/timeline.js",
+        "features/prompt-library.js",
+        "features/collapse.js",
+        "features/export.js",
+        "features/reading-tools.js",
+        "features/conversation-workbench.js",
+        "features/conversation-history.js",
+        "features/offline-export.js",
+        "ui/toolbar.js",
+        "contentScript.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*"
+  ]
+}

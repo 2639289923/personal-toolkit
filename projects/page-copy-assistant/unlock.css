@@ -1,0 +1,5 @@
+html, body, body *, body *::before, body *::after {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+

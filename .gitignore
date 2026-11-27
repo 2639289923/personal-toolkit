@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+wifi_history.json
+.DS_Store
+Thumbs.db
