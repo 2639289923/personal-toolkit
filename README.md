@@ -13,7 +13,3 @@
 
 - **Edge 扩展**。解压对应的 ZIP。在 Edge 打开 \`edge://extensions/\`，开启开发人员模式，点击「加载解压缩的扩展」，选择包含 \`manifest.json\` 的文件夹。
 - **随身 WiFi 智能诊断**。在装有 Python 3 的 Windows 电脑上解压，双击 \`start.bat\`。
-
-## 上游与许可
-
-ChatGPT 长对话插件基于 [bujue3709/GPT-Conversation-Toolkit](https://github.com/bujue3709/GPT-Conversation-Toolkit)，目录中保留上游 MIT 许可证。
